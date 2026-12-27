@@ -10,10 +10,19 @@ async function getAll(): Promise<Knowledge[]> {
   return knowledges;
 }
 
+/**
+ * ナレッジを 1 件保存する (なければ作成、あれば上書き)
+ *
+ * 変更点: 何もしない仮の実装だったものを、ファイルに保存するように実装した
+ *
+ * @param knowledge 保存するナレッジ
+ */
 async function upsert(knowledge: Knowledge): Promise<void> {
   // 記事データをJSON文字列に変換する
+  // オブジェクトのままではファイルに書き込めず、`getAll` も JSON として読み込むため
   const content = JSON.stringify(knowledge);
   // 記事IDをファイル名として、storageフォルダに記事データを保存する
+  // ID は 1 件ごとに違うので、ほかの記事を上書きしない
   await writeFile(`./storage/${knowledge.knowledgeId}.json`, content);
 }
 
