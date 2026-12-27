@@ -12,21 +12,27 @@ export function KnowledgeListFeature({ userName, knowledges }: Props) {
       <p>
         こんばんは <span class="text-blue-500 font-bold">{userName}</span> さん
       </p>
-      <form>
+      <form action="/knowledges" method="post">
         <div class="textbox">
-          <textarea name="content" placeholder="ナレッジを入力"></textarea>
+          <textarea name="content" placeholder="ナレッジを入力" required></textarea>
         </div>
-        <button type="submit">投稿</button>
+        <button type="submit">
+          投稿
+        </button>
       </form>
       {knowledges.length ? (
         <ul>
           {knowledges.map((knowledge) => (
-            <li key={knowledge.knowledgeId}>{knowledge.knowledgeId}</li>
+            <li key={knowledge.knowledgeId}>
+              {knowledge.content}
+            </li>
           ))}
         </ul>
       ) : (
         <ul>
-          <li>投稿済みのナレッジは 0 件です</li>
+          <li>
+            投稿済みのナレッジは 0 件です
+          </li>
         </ul>
       )}
     </Layout>

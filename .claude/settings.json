@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx biome *)",
+      "Bash(cd /home/rararav0211/hocus-pocus-a; head -4 src/router.ts; echo ...; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit)",
+      "Bash(cd /home/rararav0211/hocus-pocus-a; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit && echo TSC_OK)"
+    ],
+    "additionalDirectories": [
+      "/home/rararav0211/hocus-pocus-a/src"
+    ]
+  }
+}
