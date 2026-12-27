@@ -12,9 +12,9 @@ export function KnowledgeListFeature({ userName, knowledges }: Props) {
       <p>
         こんばんは <span class="text-blue-500 font-bold">{userName}</span> さん
       </p>
-      <form>
+      <form action="/knowledges" method="post">
         <div class="textbox">
-          <textarea name="content" placeholder="ナレッジを入力"></textarea>
+          <textarea name="content" placeholder="ナレッジを入力" required></textarea>
         </div>
         <button type="submit">投稿</button>
       </form>
