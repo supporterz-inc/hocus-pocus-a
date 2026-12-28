@@ -47,7 +47,11 @@ export interface Knowledge {
  * @param authorId ナレッジの作成者の ID
  * @returns 新規作成されたナレッジ
  */
-function create(content: Knowledge['content'], authorId: Knowledge['authorId'], authorName: Knowledge['authorName']): Knowledge {
+function create(
+  content: Knowledge['content'],
+  authorId: Knowledge['authorId'],
+  authorName: Knowledge['authorName'],
+): Knowledge {
   const now = Math.floor(Date.now() / 1000);
 
   return {
@@ -57,7 +61,7 @@ function create(content: Knowledge['content'], authorId: Knowledge['authorId'], 
     authorId,
     createdAt: now,
     updatedAt: now,
-    authorName
+    authorName,
   };
 }
 
