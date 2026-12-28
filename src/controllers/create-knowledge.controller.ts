@@ -12,9 +12,9 @@ import { KnowledgeRepository } from '../models/knowledge.repository.js';
  * @param content ナレッジの本文
  * @param authorId ナレッジの作成者の ID (名前は重複する可能性があるため、ID を使う)
  */
-export async function createKnowledgeController(content: string, authorId: string): Promise<void> {
+export async function createKnowledgeController(content: string, authorId: string, authorName: string): Promise<void> {
   // ID と作成日時は `create` が付けてくれる
-  const knowledge = Knowledge.create(content, authorId);
+  const knowledge = Knowledge.create(content, authorId, authorName);
 
   // 保存が終わる前に一覧へ戻ると、投稿が表示されないことがあるため `await` で待つ
   await KnowledgeRepository.upsert(knowledge);

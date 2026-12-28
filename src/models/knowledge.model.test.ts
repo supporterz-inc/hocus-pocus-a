@@ -9,7 +9,8 @@ describe('Create Knowledge', () => {
   it('Knowledge が作成できる', () => {
     const content = 'This is a test content.';
     const authorId = 'test-author';
-    const knowledge = Knowledge.create(content, authorId);
+    const authorName = 'test-author-name';
+    const knowledge = Knowledge.create(content, authorId, authorName);
 
     expect(knowledge.content).toBe(content);
     expect(knowledge.authorId).toBe(authorId);
@@ -21,7 +22,7 @@ describe('Update Knowledge', () => {
   it('Knowledge が更新できる', () => {
     vi.useFakeTimers();
 
-    const original = Knowledge.create('This is an original content', 'test-author');
+    const original = Knowledge.create('This is an original content', 'test-author', 'test-author-name');
     const content = 'This is an updated content.';
 
     vi.advanceTimersByTime(10000);
