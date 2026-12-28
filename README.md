@@ -1,11 +1,3 @@
-## Members
-
-- Satake
-- 
-- 
-- 
-- 
-
 Hocus Pocus | Knowledge Sharing Platform for GEEK-Project
 ===============================================================================
 
