@@ -56,7 +56,7 @@ export function KnowledgeListFeature({ userName, knowledges }: Props) {
           {knowledges.map((knowledge) => (
             // `key` は 1 件ずつを見分けるための目印で、画面には表示されない
             <li id="knowledgePost" key={knowledge.knowledgeId}>
-              {knowledge.authorId}
+              {knowledge.authorName}
               <div
                 class="markdown"
                 dangerouslySetInnerHTML={{

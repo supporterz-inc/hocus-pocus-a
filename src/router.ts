@@ -42,12 +42,14 @@ router.post('/knowledges', async (ctx) => {
   // フォームの値は送る人が書き換えられるため、作成者の ID はログイン情報から取り出す
   const authorId = ctx.get('userId');
 
+  const authorName = ctx.get('userName');
+
   // ファイルが送られたり、何も送られなかったりすることもあるため、文字列でなければ保存せずに断る
   if (typeof content !== 'string') {
     return ctx.text('本文を入力してください', 400);
   }
 
-  await createKnowledgeController(content, authorId);
+  await createKnowledgeController(content, authorId, authorName);
 
   // 一覧へ移動させることで、再読み込みしても同じ内容が二重に投稿されない
   return ctx.redirect('/');
