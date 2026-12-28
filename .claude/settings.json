@@ -4,10 +4,12 @@
       "Bash(npx biome *)",
       "Bash(cd /home/rararav0211/hocus-pocus-a; head -4 src/router.ts; echo ...; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit)",
       "Bash(cd /home/rararav0211/hocus-pocus-a; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit && echo TSC_OK)",
-      "Bash(node --input-type=module -e 'import {glob,readFile} from \"node:fs/promises\"; for \\(const f of await Array.fromAsync\\(glob\\(\"./storage/**/*.json\"\\)\\)\\) {const k=JSON.parse\\(await readFile\\(f,\"utf-8\"\\)\\); console.log\\(f.slice\\(8,16\\), k.createdAt\\)}')"
+      "Bash(node --input-type=module -e 'import {glob,readFile} from \"node:fs/promises\"; for \\(const f of await Array.fromAsync\\(glob\\(\"./storage/**/*.json\"\\)\\)\\) {const k=JSON.parse\\(await readFile\\(f,\"utf-8\"\\)\\); console.log\\(f.slice\\(8,16\\), k.createdAt\\)}')",
+      "Bash(cd /home/rararav0211/hocus-pocus-a; git status -sb; git log --oneline -6; ls -a . .github/workflows 2>/dev/null; echo \"--- deps\"; sed -n '/\"dependencies\"/,$p' package.json; echo \"--- deploy files\"; cat Dockerfile* .dockerignore .github/workflows/* vite.config.* 2>/dev/null; echo \"--- index\"; cat src/index.ts)"
     ],
     "additionalDirectories": [
-      "/home/rararav0211/hocus-pocus-a/src"
+      "/home/rararav0211/hocus-pocus-a/src",
+      "/home/rararav0211/hocus-pocus-a"
     ]
   }
 }
