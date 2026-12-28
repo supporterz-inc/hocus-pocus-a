@@ -5,7 +5,11 @@
       "Bash(cd /home/rararav0211/hocus-pocus-a; head -4 src/router.ts; echo ...; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit)",
       "Bash(cd /home/rararav0211/hocus-pocus-a; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit && echo TSC_OK)",
       "Bash(node --input-type=module -e 'import {glob,readFile} from \"node:fs/promises\"; for \\(const f of await Array.fromAsync\\(glob\\(\"./storage/**/*.json\"\\)\\)\\) {const k=JSON.parse\\(await readFile\\(f,\"utf-8\"\\)\\); console.log\\(f.slice\\(8,16\\), k.createdAt\\)}')",
-      "Bash(cd /home/rararav0211/hocus-pocus-a; git status -sb; git log --oneline -6; ls -a . .github/workflows 2>/dev/null; echo \"--- deps\"; sed -n '/\"dependencies\"/,$p' package.json; echo \"--- deploy files\"; cat Dockerfile* .dockerignore .github/workflows/* vite.config.* 2>/dev/null; echo \"--- index\"; cat src/index.ts)"
+      "Bash(cd /home/rararav0211/hocus-pocus-a; git status -sb; git log --oneline -6; ls -a . .github/workflows 2>/dev/null; echo \"--- deps\"; sed -n '/\"dependencies\"/,$p' package.json; echo \"--- deploy files\"; cat Dockerfile* .dockerignore .github/workflows/* vite.config.* 2>/dev/null; echo \"--- index\"; cat src/index.ts)",
+      "Bash(sed -n '15,$p' src/controllers/create-knowledge.controller.ts)",
+      "Bash(sed -n '19,$p' src/router.ts)",
+      "Bash(sed -n '1,4p;28,$p' src/models/knowledge.repository.ts)",
+      "Bash(sed -n '/<li /,/<\\\\/li>/p' src/features/KnowledgeListFeature.tsx)"
     ],
     "additionalDirectories": [
       "/home/rararav0211/hocus-pocus-a/src",
