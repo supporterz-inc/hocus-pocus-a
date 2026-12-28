@@ -1,4 +1,4 @@
-import { glob, readFile, writeFile } from 'node:fs/promises';
+import { glob, mkdir, readFile, writeFile } from 'node:fs/promises';
 
 import type { Knowledge } from './knowledge.model.js';
 
@@ -23,6 +23,8 @@ async function upsert(knowledge: Knowledge): Promise<void> {
   const content = JSON.stringify(knowledge);
   // 記事IDをファイル名として、storageフォルダに記事データを保存する
   // ID は 1 件ごとに違うので、ほかの記事を上書きしない
+  await mkdir('./storage', { recursive: true });
+  
   await writeFile(`./storage/${knowledge.knowledgeId}.json`, content);
 }
 
