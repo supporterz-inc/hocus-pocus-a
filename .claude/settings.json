@@ -3,7 +3,8 @@
     "allow": [
       "Bash(npx biome *)",
       "Bash(cd /home/rararav0211/hocus-pocus-a; head -4 src/router.ts; echo ...; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit)",
-      "Bash(cd /home/rararav0211/hocus-pocus-a; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit && echo TSC_OK)"
+      "Bash(cd /home/rararav0211/hocus-pocus-a; sed -n '/router.post/,$p' src/router.ts; echo; npx tsc --noEmit && echo TSC_OK)",
+      "Bash(node --input-type=module -e 'import {glob,readFile} from \"node:fs/promises\"; for \\(const f of await Array.fromAsync\\(glob\\(\"./storage/**/*.json\"\\)\\)\\) {const k=JSON.parse\\(await readFile\\(f,\"utf-8\"\\)\\); console.log\\(f.slice\\(8,16\\), k.createdAt\\)}')"
     ],
     "additionalDirectories": [
       "/home/rararav0211/hocus-pocus-a/src"
