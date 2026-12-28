@@ -45,3 +45,18 @@
   --border-radius-8:       8px;
   --border-radius-full: 9999px;
 }
+
+.markdown h1 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.markdown ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+li {
+  border: 1px, black, solid;
+  margin-bottom: 10px;
+}

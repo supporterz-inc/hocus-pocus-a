@@ -17,11 +17,13 @@
   "dependencies": {
     "@hono/node-server": "^2.0.10",
     "hono": "^4.12.30",
-    "jose": "^6.2.3"
+    "jose": "^6.2.3",
+    "markdown-it": "^15.2.2"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.4",
     "@tailwindcss/vite": "^4.3.3",
+    "@types/markdown-it": "^14.2.0",
     "@types/node": "^26.1.1",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",

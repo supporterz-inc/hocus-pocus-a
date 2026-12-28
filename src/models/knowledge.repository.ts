@@ -7,7 +7,7 @@ async function getAll(): Promise<Knowledge[]> {
 
   const knowledges = await Promise.all(files.map((file) => readFile(file, 'utf-8').then(JSON.parse)));
 
-  return knowledges;
+  return knowledges.sort((a, b) => b.createdAt - a.createdAt);
 }
 
 /**
